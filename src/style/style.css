@@ -1,0 +1,44 @@
+.flex_container{
+    background-color:aqua;
+    width: 100%;
+    height: 60%;
+    display: flex;
+    flex-direction: row;
+}
+
+.flex_div1 {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    background-color: red;
+}
+
+.flex_div2 {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    background-color: yellow;
+}
+
+       
+.Container{
+     background-color:aqua;
+    width: 900px;
+    height: 200px;
+    display: flex;
+    flex-direction: row;
+}
+
+.BZ-DIV1{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    background-color: red;
+}
+
+.BZ-DIV2{
+     width: 100px;
+    height: 100px;
+    margin: 10px;
+    background-color: yellow;
+}
